@@ -54,4 +54,4 @@ The project covers, among other topics:
 
 ## Author
 
-Oguz Kuyucu
+Oğuz Kuyucu
