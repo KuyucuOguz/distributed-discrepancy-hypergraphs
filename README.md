@@ -12,16 +12,15 @@ The main objective is to design distributed coloring procedures that achieve low
 
 ## Main Result
 
+Let H = (V, E) be a hypergraph of rank at most r and maximum degree Δ, and let ε > 0.
 
-Let $H=(V,E)$ be a hypergraph of rank at most $r$ and maximum degree $\Delta$, and let $\varepsilon > 0$.
+The main algorithm computes a two-coloring such that, for every vertex v,
 
-The main algorithm computes a two-coloring such that, for every vertex $v$,
-
-\mathbb{E}[\operatorname{disc}(v)] \leq 2r(1+\varepsilon)
+E[disc(v)] ≤ 2r(1 + ε),
 
 in
 
-O\left(\frac{\Delta \log n}{\varepsilon^2 r^2}\right)
+O(Δ log n / (ε²r²))
 
 rounds with high probability in the LOCAL model.
 
